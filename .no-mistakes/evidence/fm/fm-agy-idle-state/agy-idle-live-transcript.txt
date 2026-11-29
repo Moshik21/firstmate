@@ -1,0 +1,56 @@
+# agy 1.5.20, herdr 0.9.5, Herdr lab session fm-lab-agy-idle-51307-14756 pane w1:p1
+# worker branch head: bff4871a3a4aaa7e263f33ee327cf012bbb9e323; project main: 1c4ee966284ce721f4b1e1d73ac4221141c04e63
+
+## live agy pane (bottom rows, post-turn idle)
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+>
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+? for shortcuts                                                                             auto · Gemini 4 Neon · high
+
+## BASE f19c2f36: bin/fm-crew-state.sh agy-idle
+state: unknown · source: pane · harness state unavailable (unknown agy-regex)
+meta local_done_head: <none>
+## BASE: bin/fm-merge-local.sh agy-idle
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  watcher supervision needs Stop-owned automatic recovery; inspect the hook registration and startup status before ending the turn.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+error: missing or malformed local done head for task agy-idle; report readiness before approval
+exit=1
+
+## TARGET f922a7ff: bin/fm-crew-state.sh agy-idle
+state: done · source: status-log · committed on branch
+meta local_done_head: local_done_head=bff4871a3a4aaa7e263f33ee327cf012bbb9e323
+
+## ADVERSARIAL (target): unsent text typed into the agy composer
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+> half typed steer
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                            auto · Gemini 4 Neon · high
+state: unknown · source: pane · harness state unavailable (unknown agy-regex)
+meta local_done_head: <none>
+
+## BUSY (target): a new turn in flight while the status log still says done
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+>
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+esc to cancel                                                                               auto · Gemini 4 Neon · high
+state: working · source: pane · harness busy (herdr-native)
+meta local_done_head: <none>
+
+## IDLE AGAIN (target): turn finished, empty prompt
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+>
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+? for shortcuts                                                                             auto · Gemini 4 Neon · high
+state: done · source: status-log · committed on branch
+meta local_done_head: local_done_head=bff4871a3a4aaa7e263f33ee327cf012bbb9e323
+
+## TARGET: bin/fm-merge-local.sh agy-idle (project main before: 1c4ee966284ce721f4b1e1d73ac4221141c04e63)
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+merged fm/agy-idle into local main (1c4ee966284ce721f4b1e1d73ac4221141c04e63 -> bff4871) in $LAB/projects/demo
+project main after merge: bff4871a3a4aaa7e263f33ee327cf012bbb9e323; worker head: bff4871a3a4aaa7e263f33ee327cf012bbb9e323
